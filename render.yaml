@@ -1,0 +1,23 @@
+services:
+  # FastAPI Backend Web Service
+  - type: web
+    name: carenet-backend
+    env: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.0
+      - key: DATABASE_URL
+        fromDatabase:
+          name: carenet-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: 120
+
+databases:
+  # PostgreSQL Database Instance
+  - name: carenet-db
+    plan: free

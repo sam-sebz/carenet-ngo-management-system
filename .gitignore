@@ -1,0 +1,65 @@
+# Core Node.js / React Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python / FastAPI Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+pyvenv.cfg
+.env
+.env.local
+.env.*.local
+
+# Databases & Local DB Storage
+*.db
+*.sqlite3
+*.sqlite
+ngo_donation.db
+test_ngo_donation.db
+
+# Receipts Generated PDFs (Do not commit user documents)
+backend/receipts_storage/*.pdf
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Specific Files
+.DS_Store
+Thumbs.db
